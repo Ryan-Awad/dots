@@ -76,7 +76,7 @@ fonfigure_symlinks() {
 }
 
 main() {
-  echo "NOTE:  "
+  echo "[*] NOTE: This script might delete and/or overwrite some important files!"
   confirm_proceed "Configuring the following user: $(whoami)"
 
   echo "[!] Installing the following packages: "
