@@ -67,12 +67,16 @@ install_pkgs() {
   sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
 }
 
-configure_symlinks() { # issue with files that already exist
+fonfigure_symlinks() {
+  # removing already existing files before creating the symlinks
+  rm ~/.zshrc 
+  rm -rf ~/.local/share/fonts
   ln -s ~/.config/.zshrc ~/.zshrc
   ln -s ~/.config/fonts ~/.local/share/fonts
 }
 
 main() {
+  echo "NOTE:  "
   confirm_proceed "Configuring the following user: $(whoami)"
 
   echo "[!] Installing the following packages: "
