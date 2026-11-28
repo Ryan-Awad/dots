@@ -17,12 +17,6 @@
 !fonts/
 !fonts/**
 
-!hypr/
-!hypr/**
-
-!waybar/
-!waybar/**
-
 !btop/
 !btop/**
 
@@ -35,9 +29,6 @@
 !kitty/
 !kitty/**
 
-!nwg-displays/
-!nwg-displays/**
-
 !rofi/
 !rofi/**
 
@@ -46,7 +37,6 @@
 
 !nvim/
 !nvim/**
-
 
 !i3/
 !i3/**
