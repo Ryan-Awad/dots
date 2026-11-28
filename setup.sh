@@ -19,22 +19,12 @@ confirm_proceed() {
 
 install_pkgs() {
   sudo pacman -Syu \
-    git \
-    base-devel \
-    zsh \
-    waybar \
-    hyprlock \
-    hyprpaper \
-    hyprsunset \
-    hyprshot \
-    rofi \
-    kitty \
-    ttf-font-awesome \
-    noto-fonts-emoji \
-    nwg-displays \
+    i3-wm i3status feh maim redshift xorg-xinput \
+    git base-devel zsh \
+    rofi kitty \
+    ttf-font-awesome noto-fonts-emoji \
     ly \
-    brightnessctl \
-    playerctl
+    brightnessctl playerctl
 
   sudo pacman -Syu \
     btop \
@@ -66,7 +56,8 @@ install_pkgs() {
   yay -Syu \
     gnome-themes-extra-gtk2 \
     adwaita-qt5-git \
-    adwaita-qt6-git
+    adwaita-qt6-git \
+    i3lock-color
 
   go install golang.org/x/tools/gopls@latest
   go install github.com/nametake/golangci-lint-langserver@latest
