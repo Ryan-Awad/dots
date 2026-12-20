@@ -76,7 +76,8 @@ install_pkgs() {
   sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
 }
 
-configure_symlinks() { # issue with files that already exist
+configure_symlinks() {
+  rm -rf ~/.zshrc ~/.local/share/fonts
   ln -s ~/.config/.zshrc ~/.zshrc
   ln -s ~/.config/fonts ~/.local/share/fonts
 }

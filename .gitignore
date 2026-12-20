@@ -23,14 +23,8 @@
 !waybar/
 !waybar/**
 
-!btop/
-!btop/**
-
 !fastfetch/
 !fastfetch/**
-
-!htop/
-!htop/**
 
 !kitty/
 !kitty/**
