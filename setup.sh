@@ -34,7 +34,8 @@ install_pkgs() {
     nwg-displays \
     ly \
     brightnessctl \
-    playerctl
+    playerctl \
+    xdg-desktop-portal-hyprland
 
   sudo pacman -Syu \
     btop \
